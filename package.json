@@ -58,36 +58,32 @@
   },
   "dependencies": {
     "@sanity/client": "^6.29.1",
+    "@sanity/icons": "^3.8.0",
+    "@sanity/ui": "^2.16.29",
     "@uselamina/sdk": "^0.8.0",
     "react-is": "^19.2.5"
   },
   "devDependencies": {
-    "@sanity/icons": "^3.5.0",
-    "@sanity/ui": "^2.10.0",
-    "react": "^19.0.0",
-    "sanity": "^3.72.0",
-    "styled-components": "^6.1.0",
-    "typescript": "^5.7.0"
+    "@types/node": "^22.12.0",
+    "react": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "@sanity/icons": "^3.0.0",
-    "@sanity/ui": "^2.0.0",
-    "react": "^18.0.0 || ^19.0.0",
-    "sanity": "^3.0.0",
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0",
     "styled-components": "^6.0.0"
   },
   "peerDependenciesMeta": {
     "react": {
       "optional": true
     },
-    "@sanity/ui": {
-      "optional": true
-    },
-    "@sanity/icons": {
-      "optional": true
-    },
     "styled-components": {
       "optional": true
     }
+  },
+  "engines": {
+    "node": ">=22.12"
   }
 }
